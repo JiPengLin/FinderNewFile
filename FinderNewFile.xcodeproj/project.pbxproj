@@ -6,9 +6,87 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FCE0C90F2EFFCC1F005547A7 /* FinderExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FCE0C8F22EFFC47B005547A7 /* FinderExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FCE0C9042EFFCBBC005547A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FCE0C8D82EFFC424005547A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FCE0C8F12EFFC47B005547A7;
+			remoteInfo = FinderExtension;
+		};
+		FCE0C9072EFFCBC7005547A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FCE0C8D82EFFC424005547A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FCE0C8F12EFFC47B005547A7;
+			remoteInfo = FinderExtension;
+		};
+		FCE0C9092EFFCBD1005547A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FCE0C8D82EFFC424005547A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FCE0C8F12EFFC47B005547A7;
+			remoteInfo = FinderExtension;
+		};
+		FCE0C90B2EFFCBDC005547A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FCE0C8D82EFFC424005547A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FCE0C8F12EFFC47B005547A7;
+			remoteInfo = FinderExtension;
+		};
+		FCE0C9102EFFCC1F005547A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FCE0C8D82EFFC424005547A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FCE0C8F12EFFC47B005547A7;
+			remoteInfo = FinderExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FCE0C8FF2EFFC9A0005547A7 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 7;
+			files = (
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCE0C9122EFFCC1F005547A7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FCE0C90F2EFFCC1F005547A7 /* FinderExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		FCE0C8E02EFFC424005547A7 /* FinderNewFile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FinderNewFile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FCE0C8F22EFFC47B005547A7 /* FinderExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FinderExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FCE0C90D2EFFCBE1005547A7 /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FCE0C8FA2EFFC47B005547A7 /* Exceptions for "FinderExtension" folder in "FinderExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FCE0C8F12EFFC47B005547A7 /* FinderExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		FCE0C8E22EFFC424005547A7 /* FinderNewFile */ = {
@@ -16,10 +94,25 @@
 			path = FinderNewFile;
 			sourceTree = "<group>";
 		};
+		FCE0C8F32EFFC47B005547A7 /* FinderExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FCE0C8FA2EFFC47B005547A7 /* Exceptions for "FinderExtension" folder in "FinderExtension" target */,
+			);
+			path = FinderExtension;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		FCE0C8DD2EFFC424005547A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCE0C8EF2EFFC47B005547A7 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +126,8 @@
 			isa = PBXGroup;
 			children = (
 				FCE0C8E22EFFC424005547A7 /* FinderNewFile */,
+				FCE0C8F32EFFC47B005547A7 /* FinderExtension */,
+				FCE0C9002EFFCB88005547A7 /* Frameworks */,
 				FCE0C8E12EFFC424005547A7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +136,17 @@
 			isa = PBXGroup;
 			children = (
 				FCE0C8E02EFFC424005547A7 /* FinderNewFile.app */,
+				FCE0C8F22EFFC47B005547A7 /* FinderExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		FCE0C9002EFFCB88005547A7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FCE0C90D2EFFCBE1005547A7 /* Accelerate.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +159,17 @@
 				FCE0C8DC2EFFC424005547A7 /* Sources */,
 				FCE0C8DD2EFFC424005547A7 /* Frameworks */,
 				FCE0C8DE2EFFC424005547A7 /* Resources */,
+				FCE0C8FF2EFFC9A0005547A7 /* Embed App Extensions */,
+				FCE0C9122EFFCC1F005547A7 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				FCE0C9052EFFCBBC005547A7 /* PBXTargetDependency */,
+				FCE0C9082EFFCBC7005547A7 /* PBXTargetDependency */,
+				FCE0C90A2EFFCBD1005547A7 /* PBXTargetDependency */,
+				FCE0C90C2EFFCBDC005547A7 /* PBXTargetDependency */,
+				FCE0C9112EFFCC1F005547A7 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				FCE0C8E22EFFC424005547A7 /* FinderNewFile */,
@@ -69,6 +180,28 @@
 			productName = FinderNewFile;
 			productReference = FCE0C8E02EFFC424005547A7 /* FinderNewFile.app */;
 			productType = "com.apple.product-type.application";
+		};
+		FCE0C8F12EFFC47B005547A7 /* FinderExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FCE0C8FB2EFFC47B005547A7 /* Build configuration list for PBXNativeTarget "FinderExtension" */;
+			buildPhases = (
+				FCE0C8EE2EFFC47B005547A7 /* Sources */,
+				FCE0C8EF2EFFC47B005547A7 /* Frameworks */,
+				FCE0C8F02EFFC47B005547A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				FCE0C8F32EFFC47B005547A7 /* FinderExtension */,
+			);
+			name = FinderExtension;
+			packageProductDependencies = (
+			);
+			productName = FinderExtension;
+			productReference = FCE0C8F22EFFC47B005547A7 /* FinderExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +214,9 @@
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					FCE0C8DF2EFFC424005547A7 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					FCE0C8F12EFFC47B005547A7 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
@@ -100,12 +236,20 @@
 			projectRoot = "";
 			targets = (
 				FCE0C8DF2EFFC424005547A7 /* FinderNewFile */,
+				FCE0C8F12EFFC47B005547A7 /* FinderExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		FCE0C8DE2EFFC424005547A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCE0C8F02EFFC47B005547A7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +266,42 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FCE0C8EE2EFFC47B005547A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FCE0C9052EFFCBBC005547A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FCE0C8F12EFFC47B005547A7 /* FinderExtension */;
+			targetProxy = FCE0C9042EFFCBBC005547A7 /* PBXContainerItemProxy */;
+		};
+		FCE0C9082EFFCBC7005547A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FCE0C8F12EFFC47B005547A7 /* FinderExtension */;
+			targetProxy = FCE0C9072EFFCBC7005547A7 /* PBXContainerItemProxy */;
+		};
+		FCE0C90A2EFFCBD1005547A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FCE0C8F12EFFC47B005547A7 /* FinderExtension */;
+			targetProxy = FCE0C9092EFFCBD1005547A7 /* PBXContainerItemProxy */;
+		};
+		FCE0C90C2EFFCBDC005547A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FCE0C8F12EFFC47B005547A7 /* FinderExtension */;
+			targetProxy = FCE0C90B2EFFCBDC005547A7 /* PBXContainerItemProxy */;
+		};
+		FCE0C9112EFFCC1F005547A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FCE0C8F12EFFC47B005547A7 /* FinderExtension */;
+			targetProxy = FCE0C9102EFFCC1F005547A7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		FCE0C8E92EFFC425005547A7 /* Debug */ = {
@@ -259,6 +438,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -291,6 +471,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -303,6 +484,94 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		FCE0C8FC2EFFC47B005547A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FinderExtension/FinderExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WU2P8328QX;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FinderExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FinderExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.JiPengLin.FinderNewFile.FinderExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FCE0C8FD2EFFC47B005547A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FinderExtension/FinderExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WU2P8328QX;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FinderExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FinderExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.JiPengLin.FinderNewFile.FinderExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -326,6 +595,15 @@
 			buildConfigurations = (
 				FCE0C8EC2EFFC425005547A7 /* Debug */,
 				FCE0C8ED2EFFC425005547A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FCE0C8FB2EFFC47B005547A7 /* Build configuration list for PBXNativeTarget "FinderExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCE0C8FC2EFFC47B005547A7 /* Debug */,
+				FCE0C8FD2EFFC47B005547A7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
